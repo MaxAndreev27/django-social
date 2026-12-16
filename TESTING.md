@@ -227,13 +227,13 @@ skip_covered = False
 
 ### GitHub Actions
 
-Tests run automatically on:
+The CI/CD workflow runs tests automatically on:
 
 - Every push to main/develop branches
 - Every pull request
-- Scheduled weekly runs
 
-See `.github/workflows/tests.yml` for configuration.
+Deploys to Fly.io run only on pushes to `main`, and only after the test job passes.
+See [.github/workflows/ci-cd.yml](.github/workflows/ci-cd.yml) for configuration.
 
 ### Local Pre-commit Checks
 
